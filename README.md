@@ -1,16 +1,131 @@
-# React + Vite
+# 🚀 Saarthi AI
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+> **Your AI Guide to Government Benefits**
 
-Currently, two official plugins are available:
+Saarthi AI is an intelligent multilingual assistant that helps citizens discover, understand, and apply for government welfare schemes across India.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Built using **Sarvam AI** and **Retrieval-Augmented Generation (RAG)**, Saarthi AI retrieves information only from a verified knowledge base, ensuring trustworthy and accurate responses.
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+# 🌟 Problem Statement
 
-## Expanding the ESLint configuration
+India has thousands of Central and State Government welfare schemes.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Unfortunately,
+
+- People don't know which schemes exist.
+- Government websites are difficult to understand.
+- Eligibility rules are confusing.
+- Information is spread across multiple portals.
+- Many citizens miss benefits they deserve.
+
+---
+
+# 💡 Our Solution
+
+Saarthi AI acts as a personal AI government assistant.
+
+Users can simply ask questions in their own language.
+
+Example:
+
+> "I'm a farmer from Karnataka. Which schemes can I apply for?"
+
+or
+
+> "मुझे छात्रवृत्ति चाहिए"
+
+or
+
+> "ನನಗೆ ರೈತರ ಯೋಜನೆ ಬೇಕು"
+
+The assistant understands the language, searches verified government scheme data using **RAG**, and responds in the same language.
+
+---
+
+# ✨ Features
+
+- 🤖 AI Government Assistant
+- 📚 RAG-based Knowledge Retrieval
+- 🌍 Multilingual Support using Sarvam AI
+- 📊 Eligibility Scoring Engine
+- 📄 Smart Document Checker
+- 🗺️ Personalized Application Roadmap
+- 🔍 Fraud Detection
+- 📖 Government Language Simplifier
+- 🔄 State + Central Scheme Merger
+- 👤 User Profile-based Recommendations
+- 🔒 Secure & Privacy-first
+
+---
+
+# 🧠 Powered By
+
+- Sarvam AI
+- Retrieval-Augmented Generation (RAG)
+- React
+- Vite
+- JavaScript
+
+---
+
+# 🏗️ Tech Stack
+
+Frontend
+
+- React
+- Vite
+- CSS
+
+AI
+
+- Sarvam AI APIs
+- RAG Pipeline
+
+Future Backend
+
+- Node.js
+- Express
+- MongoDB
+
+---
+
+# 📂 Project Structure
+
+```
+src/
+ ├── components/
+ ├── services/
+ ├── data/
+ ├── assets/
+ ├── App.jsx
+ └── main.jsx
+```
+
+---
+
+# 🚀 Future Scope
+
+- Voice-based conversations
+- OCR for Government Documents
+- Aadhaar Verification
+- DigiLocker Integration
+- WhatsApp Assistant
+- Offline Mobile App
+
+---
+
+# 🎯 Hackathon Track
+
+Sarvam AI Track
+
+---
+
+# 👨‍💻 Team
+
+HackHaz
+
+---
+
+# ⭐ Built with ❤️ for Digital India
